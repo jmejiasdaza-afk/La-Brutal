@@ -623,9 +623,9 @@ export default function App() {
               <motion.h2 
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                className="font-poppins font-black text-6xl md:text-8xl tracking-tighter text-white inline-block mb-3 bg-gradient-to-br from-white to-white/40 -webkit-background-clip-text text-transparent"
+                className="burger-textured text-4xl sm:text-6xl md:text-8xl font-black tracking-tighter mb-3"
               >
-                BURGXR
+                La Brutal
               </motion.h2>
               <p className="font-poppins font-bold text-lg text-burger-orange uppercase tracking-widest mb-6">
                 SABOR SALVAJE DESDE 2026
@@ -633,9 +633,9 @@ export default function App() {
 
               <div className="grid grid-cols-2 gap-4 max-w-xs mt-4">
                 <div className="flex flex-col gap-1">
-                  <span className="font-poppins font-black text-[10px] text-white/40 tracking-wider uppercase">REGIONES</span>
-                  <p className="font-sans text-sm text-white/80">Madrid Sur, ES</p>
-                  <p className="font-sans text-sm text-white/80">Barcelona Centro, ES</p>
+                  <span className="font-poppins font-black text-[10px] text-white/40 tracking-wider uppercase">DIRECCIÓN</span>
+                  <p className="font-sans text-sm text-white/80">"Av. Libertador" Urb. Bararida.</p>
+                  <p className="font-sans text-sm text-white/80">Barquisimeto, Edo. Lara - Venezuela</p>
                 </div>
                 <div className="flex flex-col gap-1">
                   <span className="font-poppins font-black text-[10px] text-white/40 tracking-wider uppercase">HORARIOS</span>
