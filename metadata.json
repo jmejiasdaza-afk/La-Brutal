@@ -1,0 +1,6 @@
+{
+  "name": "La Brutal - Hamburguesería Premium",
+  "description": "Una landing page cinemática, responsiva y de alto impacto visual para la hamburguesería premium La Brutal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

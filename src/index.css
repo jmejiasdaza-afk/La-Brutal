@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&family=Dancing+Script:wght@700&family=Inter:wght@400;700&display=swap');
+
+@theme {
+  --font-display: "Poppins", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-script: "Dancing Script", cursive;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-burger-yellow: #ffc222;
+  --color-burger-orange: #f27d26;
+  --color-burger-purple: #420264;
+}
+
+@layer base {
+  body {
+    @apply antialiased overflow-x-hidden bg-black;
+  }
+}
+
+/* Efecto de Texto Volcánico Degradado y Desgastado */
+.burger-textured {
+  position: relative;
+  background: linear-gradient(180deg, #ffc222 0%, #f27d26 50%, #e11d48 100%);
+  background-size: 100% 200%;
+  background-image: url('https://www.transparenttextures.com/patterns/grunge-wall.png'), 
+                    linear-gradient(180deg, #ffc222 0%, #f27d26 50%, #e11d48 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  text-transform: uppercase;
+  line-height: 0.75;
+  letter-spacing: -0.05em;
+  filter: url(#rough-edges) drop-shadow(0 0 12px rgba(242, 125, 38, 0.6));
+  display: inline-block;
+  animation: fire-flow 4s ease-in-out infinite;
+}
+
+@keyframes fire-flow {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 0% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+}
+
